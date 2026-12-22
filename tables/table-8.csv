@@ -1,0 +1,8 @@
+# Table 8. Remote sensing and geophysics in geohazard assessment.
+Hazard,Remote-sensing observable,Geophysical observable,What fusion adds,Representative work
+Landslides,"InSAR velocity, optical change, LiDAR scarps","ERT moisture, seismic velocity, self-potential",Links motion to moisture and slip-surface depth,"[23, 75, 113]"
+Aquifer-driven subsidence,"InSAR, GNSS","AEM clay thickness, wells",Separates elastic and permanent compaction,"[65, 99, 162]"
+Coastal and urban subsidence,"InSAR, GNSS","Boreholes, geotechnical data",Exposure and attribution,"[110, 111]"
+Seismic site amplification and liquefaction,"DEM slope, terrain, water proximity",Vs30 from boreholes and surface waves,Regional site maps with uncertainty,"[69, 89, 103]"
+Permafrost degradation,"InSAR seasonal deformation, P-band SAR","GPR, ERT, AEM ice content",Active-layer thickness and ice distribution,"[48, 68, 76, 164]"
+Volcanic and tectonic deformation,InSAR,Seismic and gravity networks,Early detection in large archives,"[13, 112]"

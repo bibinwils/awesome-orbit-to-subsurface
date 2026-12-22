@@ -1,0 +1,46 @@
+{
+ "since": "2000-01-01",
+ "until": "2026-12-22",
+ "queries": [
+  {
+   "id": "Q1",
+   "arxiv": "(all:SAR OR all:PolSAR OR all:Sentinel OR all:Landsat OR all:hyperspectral) AND (all:resistivity OR all:conductivity OR all:electromagnetic OR all:magnetotelluric) AND (all:\"machine learning\" OR all:\"deep learning\" OR all:\"neural network\" OR all:\"random forest\")",
+   "openalex": "remote sensing resistivity electrical conductivity electromagnetic induction machine learning"
+  },
+  {
+   "id": "Q2",
+   "arxiv": "(all:\"soil moisture\" OR all:salinity OR all:\"root zone\") AND (all:SAR OR all:Sentinel OR all:SMAP OR all:\"P-band\") AND (all:\"machine learning\" OR all:\"deep learning\" OR all:\"random forest\" OR all:LSTM)",
+   "openalex": "soil moisture salinity root zone SAR SMAP machine learning downscaling"
+  },
+  {
+   "id": "Q3",
+   "arxiv": "(all:GRACE OR all:\"terrestrial water storage\") AND (all:groundwater OR all:aquifer) AND (all:downscaling OR all:\"machine learning\" OR all:\"deep learning\")",
+   "openalex": "GRACE groundwater storage downscaling machine learning"
+  },
+  {
+   "id": "Q4",
+   "arxiv": "(all:InSAR OR all:\"land subsidence\") AND (all:aquifer OR all:groundwater OR all:\"airborne electromagnetic\" OR all:clay) AND (all:\"machine learning\" OR all:\"random forest\" OR all:\"deep learning\" OR all:XGBoost)",
+   "openalex": "InSAR land subsidence aquifer compaction machine learning airborne electromagnetic"
+  },
+  {
+   "id": "Q5",
+   "arxiv": "(all:prospectivity OR all:lithological OR all:\"mineral exploration\" OR all:geothermal) AND (all:ASTER OR all:hyperspectral OR all:\"remote sensing\") AND (all:aeromagnetic OR all:gravity OR all:radiometric OR all:geophysical)",
+   "openalex": "mineral prospectivity lithological mapping remote sensing airborne geophysics machine learning"
+  },
+  {
+   "id": "Q6",
+   "arxiv": "(all:landslide OR all:Vs30 OR all:liquefaction OR all:permafrost OR all:\"active layer\") AND (all:InSAR OR all:\"remote sensing\" OR all:topographic) AND (all:\"machine learning\" OR all:\"deep learning\" OR all:\"random forest\")",
+   "openalex": "landslide Vs30 liquefaction permafrost active layer remote sensing machine learning geophysics"
+  },
+  {
+   "id": "Q7",
+   "arxiv": "(all:\"foundation model\" OR all:embedding OR all:\"self-supervised\") AND (all:geophysics OR all:subsurface OR all:Vs30 OR all:seismic) AND (all:\"Earth observation\" OR all:\"remote sensing\" OR all:satellite)",
+   "openalex": "Earth observation foundation model embeddings subsurface geophysics"
+  },
+  {
+   "id": "Q8",
+   "arxiv": "(all:\"joint inversion\" OR all:\"cross-gradient\" OR all:prior) AND (all:resistivity OR all:electromagnetic OR all:GPR OR all:hydrogeophysics) AND (all:\"remote sensing\" OR all:InSAR OR all:satellite)",
+   "openalex": "joint inversion remote sensing prior resistivity electromagnetic hydrogeophysics"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Table 7. Summary of property-prediction settings.
+Target,Typical label instrument,Label depth,Most informative remote-sensing inputs,Dominant model type,Main failure mode
+Resistivity image,"MT, ERT inversion",Metres to kilometres,"L-band PolSAR, optical alteration, DEM","CNN, image-to-image",Depth mismatch; single site
+Apparent conductivity,EMI,0.5 to 6 m,"Multi-temporal optical, radar, DEM",Tree ensembles [160],Seasonal moisture confounds salinity
+Surface soil moisture,"In situ probes, GPR",0 to 5 cm,"C- and L-band SAR, radiometer","Physics retrieval, ensemble learners, LSTM [92, 93]",Vegetation and roughness
+Root-zone moisture,"Probe profiles, GPR",0 to 1 m,"P-band SAR, radiometer plus model",Physics retrieval [46],Few P-band data
+Salinity,"Laboratory EC, EMI",0 to 1 m,"Optical indices, vegetation time series",Cubist [104],Subsurface salinity invisible at surface
+Soil properties at depth,Soil profiles,0 to 2 m,"Optical, radar, terrain, climate covariates","Quantile random forest, CNN [83, 90]",Extrapolation beyond sampled settings

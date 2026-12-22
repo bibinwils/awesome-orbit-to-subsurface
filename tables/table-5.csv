@@ -1,0 +1,18 @@
+# Table 5. Datasets and resources for training and evaluation.
+Resource,Content,Coverage,Use in this field
+"UAVSAR PolSAR with MT resistivity, Coso [12]",L-band PolSAR tiles and MT-derived resistivity,"One geothermal field, USA",Supervised image-to-resistivity learning
+California statewide AEM surveys [156],"Raw, processed and inverted AEM resistivity, coarse-fraction (texture) interpretations, lithology logs","High- and medium-priority groundwater basins of California, flown 2021 to 2023","Clay-thickness labels for InSAR coupling, the role AEM plays in [65]"
+International Soil Moisture Network [78],In situ soil moisture,"Global, sparse stations",Labels for SAR and radiometer soil moisture
+"SoilGrids250m and SoilGrids 2.0 [82, 83]",Soil properties at six depths with uncertainty,"Global, 250 m",Weak labels and priors for soil properties
+Global depth to bedrock [84],Depth to bedrock,"Global, 250 m",Prior for regolith thickness
+Soil and regolith thickness grid [85],"Soil, regolith and sediment thickness","Global, 1 km",Prior for near-surface layering
+GLHYMPS [86],Permeability and porosity,Global polygons,Hydrogeological prior
+GLiM [87],Surface lithology,Global polygons,Stratification for transfer tests
+Global water-table depth [88],Modelled water-table depth,"Global, about 1 km",Prior or baseline for groundwater learning
+Global 1 km groundwater storage anomalies [161],"Downscaled GRACE and GRACE-FO groundwater storage anomalies, 2002 to 2020","Global, 1 km, monthly",Baseline and weak label for groundwater learning
+Northern Hemisphere active-layer thickness [164],"Annual active-layer thickness, 2000 to 2024","Northern Hemisphere permafrost, 1 km",Prior and comparison for permafrost studies
+Global hybrid Vs30 [89],Vs30,"Global, slope-based with regional insets",Baseline for seismic site learning
+"GRACE and GRACE-FO mascons [53, 54]",Monthly mass anomalies,Global,Downscaling target and constraint
+"EGM2008 and EMAG2 [56, 57]",Gravity and magnetic grids,Global,Regional potential-field co-variables
+OpenFWI [81],Synthetic velocity models and seismic data,Synthetic,Template for a paired synthetic benchmark
+"pyGIMLi, SimPEG [79, 80]",Open forward modelling and inversion,Software,"Generating synthetic ERT, EM and gravity pairs"

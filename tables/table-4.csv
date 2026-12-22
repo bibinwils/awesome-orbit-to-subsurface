@@ -1,0 +1,12 @@
+# Table 4. Near-surface geophysical methods and their role.
+Method,Property,Typical depth,Support of one datum,Role with remote sensing
+Electrical resistivity tomography (ERT) [2],Resistivity,1 to 100 m,Metres along a line,"Label for resistivity prediction; monitoring partner for InSAR on landslides [23, 75]"
+"Electromagnetic induction (EMI, for example EM38) [59]",Apparent conductivity,0.5 to 6 m,About 1 m footprint,Label for salinity and clay mapping
+Airborne EM (AEM) [76],Resistivity,10 to 300 m,Tens of metres,Clay thickness for InSAR coupling [65]; permafrost
+Magnetotellurics (MT),Resistivity,Tens of metres to kilometres,Station,Label for PolSAR-to-resistivity
+Ground-penetrating radar (GPR) [61],Permittivity,0.1 to 10 m,Decimetres,Moisture labels for SAR; active layer
+Seismic refraction and surface-wave (MASW),P and S velocity,1 to 100 m,Metres,Vs30 and regolith thickness labels [52]
+"Gravity (ground, airborne, satellite) [56]",Density,Metres to kilometres,Point to grid,"Basement structure, voids, groundwater mass"
+"Magnetics (ground, drone, airborne) [57]",Magnetisation,Metres to kilometres,Point to grid,"Lithology, mineralisation [77]"
+Gamma-ray spectrometry (airborne),"K, U, Th",Top 30 to 50 cm,Tens of metres,Soil and regolith mapping co-variable [7]
+"In situ soil probes, boreholes, wells","Moisture, head, lithology",Point,Point,Ground truth for every family [78]
