@@ -1,14 +1,13 @@
-# Table 1. Closest existing reviews and how this survey differs.
+"# Table 1. Closest existing reviews and how this survey differs. – = not verified against the source, omitted."
 Review,"Venue, year",Remote-sensing side,Geophysics or subsurface side,Machine learning,Gap relative to this survey
-Morley et al. [20],"Science of Remote Sensing, 2024","Photogrammetry, multispectral, thermal, hyperspectral, SAR, LiDAR, airborne gravity and magnetics","Shallow anomalies (archaeology, environmental risk, resources, caves)",Brief; notes multi-branch CNNs as an opportunity,"Detection by sensor; no quantitative property prediction, inversion or protocol"
-Babaeian et al. [21],"Reviews of Geophysics, 2019","Optical, thermal, microwave","GPR, EMI and in situ soil moisture",Partial,Soil moisture only; little on deeper properties
-Wadoux et al. [22],"Earth-Science Reviews, 2020","Covariates from optical, radar, DEM","Soil profiles, some proximal sensing",Central,Soil science framing; geophysical methods marginal
-Whiteley et al. [23],"Reviews of Geophysics, 2019",InSAR and optical mentioned,"ERT, seismic, monitoring of landslides",Minor,Landslides only; little on learned fusion
-Parsekian et al. [1],"Reviews of Geophysics, 2015",LiDAR and topography as context,"Seismic, ERT, GPR, EM in the critical zone",None,Pre-deep-learning; no fusion methods
-Zuo [31],"Natural Resources Research, 2020",ASTER and other alteration layers,"Gravity, magnetics, geochemistry",Central,Prospectivity only; remote sensing one evidence layer
+Morley et al. [20],"Science of Remote Sensing, 2025","Photogrammetry, multispectral, thermal, hyperspectral, SAR, LiDAR, airborne gravity and magnetics","Shallow anomalies (archaeology, environmental risk, resources, caves)",Brief; notes multi-branch CNNs as an opportunity,"Detection by sensor; no quantitative property prediction, inversion or protocol"
+Babaeian et al. [21],"Reviews of Geophysics, 2019","Optical, thermal, microwave","GPR, EMI and in situ soil moisture",Brief (a neural network for drone imagery),Soil moisture only
+Wadoux et al. [22],"Earth-Science Reviews, 2020",Optical imagery and terrain covariates,Soil profiles and soil databases,Central,Soil science framing; geophysical survey methods not discussed
+Whiteley et al. [23],"Reviews of Geophysics, 2019",Satellite imagery for surface extent only,Geoelectrical and seismic monitoring of landslides,–,Landslides only; little on learned fusion
+Parsekian et al. [1],"Reviews of Geophysics, 2015",Satellite and airborne remote sensing named as a complement,"Seismic, GPR, EM, NMR, ERT and gravity in the critical zone",None,"Pre-deep-learning; joint inversion of geophysical data, but no learned fusion with remote sensing"
 Akingboye et al. [24],"Preprints.org, 2026; Innovative Infrastructure Solutions, 2026",Mentioned as one data source,Environmental geophysics and geotechnics,Central,Geotechnical framing; remote sensing not a main axis
-Dou et al. [25],"arXiv, 2026",None (contrast only),Seismic interpretation,Central,"No remote sensing, no near-surface focus"
-Akingboye [32],"Discover Geoscience, 2025",None,"ERT, seismic refraction",Central,Ground methods only
+Dou et al. [25],"arXiv, 2026",Not named in the abstract,Seismic interpretation,Central,"No remote sensing, no near-surface focus"
+Akingboye [32],"Discover Geoscience, 2025",Not named in the abstract,"ERT and seismic refraction, with IP and SP",Central,Ground methods only
 Shirmard et al. [140],"Remote Sensing of Environment, 2022","Multispectral, hyperspectral, SAR for alteration and lithology",Mineral exploration targets; geophysics as auxiliary layer,Central,Mineral exploration only; no support or depth analysis
 Sun et al. [141]; Fu et al. [142],"Minerals, 2024 and 2025",Remote sensing as one evidence layer,Geophysical and geochemical evidence layers,Central (deep learning; 255 studies in [142]),Prospectivity only; evaluation not specific to sensing depth
 Nourani et al. [143]; Al Nadabi et al. [144],"Groundwater for Sustainable Development, 2024; Hydrology, 2026",GRACE and hydroclimatic covariates,Wells and groundwater storage,Central (90 and 80 studies),One family (B) and one target; no geophysical labels

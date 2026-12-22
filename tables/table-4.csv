@@ -8,5 +8,5 @@ Ground-penetrating radar (GPR) [61],Permittivity,0.1 to 10 m,Decimetres,Moisture
 Seismic refraction and surface-wave (MASW),P and S velocity,1 to 100 m,Metres,Vs30 and regolith thickness labels [52]
 "Gravity (ground, airborne, satellite) [56]",Density,Metres to kilometres,Point to grid,"Basement structure, voids, groundwater mass"
 "Magnetics (ground, drone, airborne) [57]",Magnetisation,Metres to kilometres,Point to grid,"Lithology, mineralisation [77]"
-Gamma-ray spectrometry (airborne),"K, U, Th",Top 30 to 50 cm,Tens of metres,Soil and regolith mapping co-variable [7]
+Gamma-ray spectrometry (airborne),"K, U, Th",Top 30 to 50 cm,Tens of metres,Soil and regolith mapping co-variable
 "In situ soil probes, boreholes, wells","Moisture, head, lithology",Point,Point,Ground truth for every family [78]

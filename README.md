@@ -19,12 +19,12 @@ The survey proposes STRATA, a six-item protocol for evaluating and reporting mac
 
 | File | Caption | Rows |
 | --- | --- | --- |
-| [table-1](tables/table-1.csv) | Table 1. Closest existing reviews and how this survey differs. | 19 |
+| [table-1](tables/table-1.csv) | Table 1. Closest existing reviews and how this survey differs. – = not verified against the source, omitted. | 18 |
 | [table-2](tables/table-2.csv) | Table 2. Sensing depth and physical pathway by remote-sensing modality. Depths are indicative and vary strongly with moisture, salinity and texture. | 10 |
-| [table-3](tables/table-3.csv) | Table 3. Remote-sensing missions most used in orbit-to-subsurface studies. | 16 |
+| [table-3](tables/table-3.csv) | Table 3. Remote-sensing missions most used in orbit-to-subsurface studies. – = not verified against the source, omitted. | 16 |
 | [table-4](tables/table-4.csv) | Table 4. Near-surface geophysical methods and their role. | 10 |
 | [table-5](tables/table-5.csv) | Table 5. Datasets and resources for training and evaluation. | 16 |
-| [table-6](tables/table-6.csv) | Table 6. Taxonomy of representative methods. A to E as defined above. Coupling: D = data-level, F = feature-level, P = physics-level. Model and input cells follow the cited paper or its abstract; where the material read does not name the learner or the inputs, the cell says so. | 60 |
+| [table-6](tables/table-6.csv) | Table 6. Taxonomy of representative methods. A to E as defined above. Coupling: D = data-level, F = feature-level, P = physics-level. Model and input cells follow the cited paper or its abstract; where the material read does not name the learner or the inputs, the cell says so. – = not verified against the source, omitted. | 60 |
 | [table-7](tables/table-7.csv) | Table 7. Summary of property-prediction settings. | 6 |
 | [table-8](tables/table-8.csv) | Table 8. Remote sensing and geophysics in geohazard assessment. | 6 |
 | [table-9](tables/table-9.csv) | Table 9. Strategies for coupling remote sensing with geophysical inversion. | 8 |
@@ -80,6 +80,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 - [18] C. F. Brown, M. R. Kazmierski, V. J. Pasquarella, et al., "AlphaEarth Foundations: an embedding field model for accurate and efficient global mapping from sparse label data," arXiv:2507.22291, 2025. [arXiv](https://arxiv.org/abs/2507.22291)
 - [19] H. Sheng, X. Wu, X. Si, J. Li, S. Zhang, X. Duan, "Seismic foundation model: a next generation deep-learning model in geophysics," Geophysics, vol. 90, no. 2, pp. IM59-IM79, 2025, doi:10.1190/geo2024-0262.1 (preprint arXiv:2309.02791, 2023). [arXiv](https://arxiv.org/abs/2309.02791) · [DOI](https://doi.org/10.1190/geo2024-0262.1)
+- [20] A. M. Morley, T. A. Mather, D. M. Pyle, J.-M. Kendall, "Detecting shallow subsurface anomalies with airborne and spaceborne remote sensing: a review," Science of Remote Sensing, vol. 11, 100187, 2025, doi:10.1016/j.srs.2024.100187. [DOI](https://doi.org/10.1016/j.srs.2024.100187)
 - [32] A. S. Akingboye, "Electrical and seismic refraction methods: fundamental concepts, current trends, and emerging machine learning prospects," Discover Geoscience, vol. 3, 87, 2025, doi:10.1007/s44288-025-00169-8 (arXiv:2404.00813). [arXiv](https://arxiv.org/abs/2404.00813) · [DOI](https://doi.org/10.1007/s44288-025-00169-8)
 - [128] J. Jakubik, F. Yang, B. Blumenstiel, et al., "TerraMind: large-scale generative multimodality for Earth observation," Proc. IEEE/CVF International Conference on Computer Vision (ICCV), pp. 7383-7394, 2025, doi:10.1109/ICCV51701.2025.00693 (arXiv:2504.11171). [arXiv](https://arxiv.org/abs/2504.11171) · [DOI](https://doi.org/10.1109/ICCV51701.2025.00693)
 - [142] Z. Fu, X. Zheng, Y. Yan, X. Xu, F. Zhou, X. Li, Q. Zhou, W. Mai, "The evolution of machine learning in large-scale mineral prospectivity prediction: a decade of innovation (2016-2025)," Minerals, vol. 15, no. 10, 1042, 2025, doi:10.3390/min15101042. [DOI](https://doi.org/10.3390/min15101042)
@@ -89,11 +90,10 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 ### 2024
 
-- [20] A. M. Morley, T. A. Mather, D. M. Pyle, J.-M. Kendall, "Detecting shallow subsurface anomalies with airborne and spaceborne remote sensing: a review," Science of Remote Sensing, vol. 11, 100187, 2024, doi:10.1016/j.srs.2024.100187. [DOI](https://doi.org/10.1016/j.srs.2024.100187)
 - [110] T. Davydzenka, P. Tahmasebi, N. Shokri, "Unveiling the global extent of land subsidence: the sinking crisis," Geophysical Research Letters, vol. 51, no. 4, e2023GL104497, 2024, doi:10.1029/2023GL104497. [DOI](https://doi.org/10.1029/2023GL104497)
 - [111] L. O. Ohenhen, M. Shirzaei, C. Ojha, et al., "Disappearing cities on US coasts," Nature, vol. 627, no. 8002, pp. 108-115, 2024, doi:10.1038/s41586-024-07038-3. [DOI](https://doi.org/10.1038/s41586-024-07038-3)
 - [141] K. Sun, Y. Chen, G. Geng, Z. Lu, W. Zhang, Z. Song, J. Guan, Y. Zhao, Z. Zhang, "A review of mineral prospectivity mapping using deep learning," Minerals, vol. 14, no. 10, 1021, 2024, doi:10.3390/min14101021. [DOI](https://doi.org/10.3390/min14101021)
-- [143] V. Nourani, N. Jabbarian Paknezhad, A. W. M. Ng, Z. Wen, D. Dąbrowska, S. Üzelaltınbulat, "Application of the machine learning methods for GRACE data based groundwater modeling, a systematic review," Groundwater for Sustainable Development, vol. 25, 101113, 2024, doi:10.1016/j.gsd.2024.101113. [DOI](https://doi.org/10.1016/j.gsd.2024.101113)
+- [143] V. Nourani, N. Jabbarian Paknezhad, A. W. M. Ng, Z. Wen, D. Dabrowska, S. Üzelaltınbulat, "Application of the machine learning methods for GRACE data based groundwater modeling, a systematic review," Groundwater for Sustainable Development, vol. 25, 101113, 2024, doi:10.1016/j.gsd.2024.101113. [DOI](https://doi.org/10.1016/j.gsd.2024.101113)
 - [145] Q. Liu, J. Ma, "Foundation models for geophysics: review and perspective," arXiv:2406.03163, 2024. [arXiv](https://arxiv.org/abs/2406.03163)
 - [146] T. Zhao, S. Wang, C. Ouyang, M. Chen, et al., "Artificial intelligence for geoscience: progress, challenges, and perspectives," The Innovation, vol. 5, no. 5, 100691, 2024, doi:10.1016/j.xinn.2024.100691. [DOI](https://doi.org/10.1016/j.xinn.2024.100691)
 - [167] S. Kapoor, E. M. Cantrell, K. Peng, et al., "REFORMS: consensus-based recommendations for machine-learning-based science," Science Advances, vol. 10, no. 18, eadk3452, 2024, doi:10.1126/sciadv.adk3452. [DOI](https://doi.org/10.1126/sciadv.adk3452)
@@ -159,7 +159,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [102] V. Puzyrev, "Deep learning electromagnetic inversion with convolutional neural networks," Geophysical Journal International, vol. 218, no. 2, pp. 817-832, 2019, doi:10.1093/gji/ggz204. [DOI](https://doi.org/10.1093/gji/ggz204)
 - [105] M. M. Rahaman, B. Thakur, A. Kalra, R. Li, P. Maheshwari, "Estimating high-resolution groundwater storage from GRACE: a random forest approach," Environments, vol. 6, no. 6, 63, 2019, doi:10.3390/environments6060063. [DOI](https://doi.org/10.3390/environments6060063)
 - [109] O. Ghorbanzadeh, T. Blaschke, K. Gholamnia, S. R. Meena, D. Tiede, J. Aryal, "Evaluation of different machine learning methods and deep-learning convolutional neural networks for landslide detection," Remote Sensing, vol. 11, no. 2, 196, 2019, doi:10.3390/rs11020196. [DOI](https://doi.org/10.3390/rs11020196)
-- [119] P. Ghamisi, B. Rasti, N. Yokoya, et al., "Multisource and multitemporal data fusion in remote sensing: a comprehensive review of the state of the art," IEEE Geoscience and Remote Sensing Magazine, vol. 7, no. 1, pp. 6-39, 2019, doi:10.1109/MGRS.2018.2890023. [DOI](https://doi.org/10.1109/MGRS.2018.2890023)
+- [119] P. Ghamisi, et al., "Multisource and multitemporal data fusion in remote sensing: a comprehensive review of the state of the art," IEEE Geoscience and Remote Sensing Magazine, vol. 7, no. 1, pp. 6-39, 2019, doi:10.1109/MGRS.2018.2890023. [DOI](https://doi.org/10.1109/MGRS.2018.2890023)
 - [126] M. Raissi, P. Perdikaris, G. E. Karniadakis, "Physics-informed neural networks: a deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations," Journal of Computational Physics, vol. 378, pp. 686-707, 2019, doi:10.1016/j.jcp.2018.10.045. [DOI](https://doi.org/10.1016/j.jcp.2018.10.045)
 - [127] M. Reichstein, G. Camps-Valls, B. Stevens, et al., "Deep learning and process understanding for data-driven Earth system science," Nature, vol. 566, no. 7743, pp. 195-204, 2019, doi:10.1038/s41586-019-0912-1. [DOI](https://doi.org/10.1038/s41586-019-0912-1)
 - [137] K. J. Bergen, P. A. Johnson, M. V. de Hoop, G. C. Beroza, "Machine learning for data-driven discovery in solid Earth geoscience," Science, vol. 363, no. 6433, eaau0323, 2019, doi:10.1126/science.aau0323. [DOI](https://doi.org/10.1126/science.aau0323)
