@@ -1,6 +1,6 @@
 # Table 1. Closest existing reviews and how this survey differs.
 Review,"Venue, year",Remote-sensing side,Geophysics or subsurface side,Machine learning,Gap relative to this survey
-Morley et al. [20],"Science of Remote Sensing, 2024","Photogrammetry, multispectral, thermal, hyperspectral, SAR, LiDAR, airborne gravity and magnetics","Shallow anomalies (voids, archaeology, contamination)",Brief; notes multi-branch CNNs as an opportunity,"Detection by sensor; no quantitative property prediction, inversion or protocol"
+Morley et al. [20],"Science of Remote Sensing, 2024","Photogrammetry, multispectral, thermal, hyperspectral, SAR, LiDAR, airborne gravity and magnetics","Shallow anomalies (archaeology, environmental risk, resources, caves)",Brief; notes multi-branch CNNs as an opportunity,"Detection by sensor; no quantitative property prediction, inversion or protocol"
 Babaeian et al. [21],"Reviews of Geophysics, 2019","Optical, thermal, microwave","GPR, EMI and in situ soil moisture",Partial,Soil moisture only; little on deeper properties
 Wadoux et al. [22],"Earth-Science Reviews, 2020","Covariates from optical, radar, DEM","Soil profiles, some proximal sensing",Central,Soil science framing; geophysical methods marginal
 Whiteley et al. [23],"Reviews of Geophysics, 2019",InSAR and optical mentioned,"ERT, seismic, monitoring of landslides",Minor,Landslides only; little on learned fusion

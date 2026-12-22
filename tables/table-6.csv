@@ -53,7 +53,7 @@
 51,E,Puzyrev 2019 [102],None (method donor),Conductivity,CNN EM inversion,D,Synthetic
 52,E,Liu et al. 2021 (GPRInvNet) [114],None (method donor),Permittivity,CNN GPR inversion,D,Tunnel linings
 53,D,Hasan et al. 2023 [148],InSAR-derived subsidence from 47 regions plus coastal GNSS,Subsidence-rate class; storage loss,Random forest classifier,F,"Global, about 2 km"
-54,B,Zhang et al. 2026 [161],"GRACE and GRACE-FO mascons, 19 hydroclimatic, geophysical and vegetation predictors",Groundwater storage anomaly at 1 km (wells in held-out 1 degree blocks),"XGBoost, compared with a deep neural network, stratified by aquifer",F,Global
+54,B,Zhang et al. 2026 [161],"GRACE and GRACE-FO mascons, 19 meteorological, hydrological, terrain, soil and vegetation predictors",Groundwater storage anomaly at 1 km (wells in held-out 1 degree blocks),"XGBoost, compared with a deep neural network, stratified by aquifer",F,Global
 55,A,Glover et al. 2026 [160],Sentinel-2 reflectance,Apparent-conductivity class (19 EMI surveys),Random forest,F,Coastal Ganges-Brahmaputra Delta
 56,A,Wei et al. 2026 [164],"NDVI, terrain, climate and soil covariates","Active-layer thickness (CALM and GTN-P, 199 sites)",LightGBM and XGBoost ensemble,F,"Northern Hemisphere, 1 km"
 57,A,Du et al. 2026 [165],"Drone multispectral imagery and DEM, Sentinel-2, ArcticDEM; UAVSAR L-band tested",Active-layer thickness (probing),"Two-stage random forest (5 m, then 10 m)",F,"Tundra, North Slope of Alaska"
