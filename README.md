@@ -4,31 +4,31 @@ Companion repository for the survey *From Orbit to Subsurface: A Review of Machi
 
 ## Contents
 
-- [Paper list](#paper-list): all 167 works cited in the survey, newest first, with arXiv and DOI links.
-- `references.csv`: the same references with year, type (peer-reviewed, arXiv-only, other), arXiv ID and DOI.
+- [Paper list](#paper-list): all 169 works cited in the survey, newest first, with arXiv and DOI links.
+- `references.csv`: the same references with year, type (journal or proceedings, arXiv-only, other), arXiv ID and DOI.
 - `references.bib`: the same references as BibTeX (`@misc` entries; check fields before reuse).
 - `tables/`: every table in the paper as CSV, with its caption in the first row. Numbers in the tables are as reported by the original authors, not re-run.
-- `figures/`: the figures of the paper (PDF and PNG).
+- `figures/`: the figures of the paper (PDF).
 - `search/`: the keyword queries behind the literature collection and `search_counts.py`, which counts matching records on arXiv and OpenAlex.
 
 ## STRATA reporting protocol and audit
 
-The survey proposes STRATA, a six-item protocol for evaluating and reporting machine-learning models that link remote sensing to near-surface geophysical or subsurface targets (Section 12). Its items are Spatially blocked splits (S), Truth-support matching between label and input depths and footprints (T), Representativeness and area of applicability (R), Acquisition-time alignment of images and surveys (A), Transfer tests across sites, basins or geological strata (T) and Appraisal of uncertainty, including the influence of remote-sensing priors in inversion (A). The 15-item checklist (S1 to S3, T1 to T5, R1 and R2, A1 to A5) is given in Section 12.2 of the survey for copying into a paper's supplement, the master table of 60 studies is in [`tables/table-6.csv`](tables/table-6.csv), and the audit in [`tables/table-10.csv`](tables/table-10.csv) applies it retrospectively to 17 published studies from 2014 to 2026, chosen to span the surface-to-property, downscaling, fusion and geodetic-hydrogeophysical families. The entries are the survey author's reading of each paper's abstract and, where accessible, full text, not the original authors' assessment; "n/r" means not reported in the material read, not absent from the study. STRATA is meant to sit beside general reporting standards such as REFORMS, not to replace them, and it has not yet been tested by independent groups. Section 12.4 of the survey describes a public-data test (SMAP downscaling against International Soil Moisture Network stations and a SoilGrids-style soil-property model under random, blocked and leave-one-stratum-out splits); results of that test, new audit rows and corrections with a page reference are welcome as issues or pull requests. The name is unrelated to the STRATA-S12 Sentinel-1/2 pretraining corpus (arXiv:2610.17680).
+The survey proposes STRATA, a protocol of six items and 15 checks for evaluating and reporting machine-learning models that link remote sensing to near-surface geophysical or subsurface targets (Section 12). Its items are Spatially blocked splits (S), Truth-support matching between label and input depths and footprints (T), Representativeness and area of applicability (R), Acquisition-time alignment of images and surveys (A), Transfer tests across sites, basins or geological strata (T) and Appraisal of uncertainty, including the influence of remote-sensing priors in inversion (A). The checklist of 15 checks (S1 to S3, T1 to T5, R1 and R2, A1 to A5) is given in Section 12.2 of the survey for copying into a paper's supplement, the master table of 60 studies is in [`tables/table-6.csv`](tables/table-6.csv), and the audit in [`tables/table-10.csv`](tables/table-10.csv) applies it retrospectively to 17 published studies from 2014 to 2026, chosen to span the surface-to-property, downscaling, fusion and geodetic-hydrogeophysical families. The entries are the survey's own reading of the main text of each paper, not the original authors' assessment; supplements were not read. Checks listed first are fully met, checks in parentheses partly met, "n.a." means not applicable, and any check not listed is not met. STRATA is meant to sit beside general reporting standards such as REFORMS and STeMP, not to replace them, and it has not yet been tested by independent groups. Section 12.4 of the survey describes a public-data test (SMAP downscaling against International Soil Moisture Network stations and a SoilGrids-style soil-property model under random, blocked and leave-one-stratum-out splits); results of that test, new audit rows and corrections with a page reference are welcome as issues or pull requests. The name is unrelated to the STRATA-S12 Sentinel-1/2 pretraining corpus (arXiv:2610.17680) and to the site-response program Strata (PEER Report 2008/10).
 
 ## Tables
 
 | File | Caption | Rows |
 | --- | --- | --- |
-| [table-1](tables/table-1.csv) | Table 1. Closest existing reviews and how this survey differs. – = not verified against the source, omitted. | 18 |
-| [table-2](tables/table-2.csv) | Table 2. Sensing depth and physical pathway by remote-sensing modality. Depths are indicative and vary strongly with moisture, salinity and texture. | 10 |
-| [table-3](tables/table-3.csv) | Table 3. Remote-sensing missions most used in orbit-to-subsurface studies. – = not verified against the source, omitted. | 16 |
-| [table-4](tables/table-4.csv) | Table 4. Near-surface geophysical methods and their role. | 10 |
+| [table-1](tables/table-1.csv) | Table 1. Closest existing reviews and how this survey differs. | 18 |
+| [table-2](tables/table-2.csv) | Table 2. Sensing depth and physical pathway by remote-sensing modality. Depths are indicative and vary strongly with moisture, salinity and texture. The C-, L- and P-band bare-soil depths are rules of thumb that [21] calculates as half the wavelength, not measurements. | 11 |
+| [table-3](tables/table-3.csv) | Table 3. Remote-sensing missions and systems relevant to orbit-to-subsurface studies. – = not verified against the source, omitted. | 16 |
+| [table-4](tables/table-4.csv) | Table 4. Near-surface geophysical methods and their role. Depths and supports are indicative orders of magnitude and vary with instrument, layout and ground conditions. | 10 |
 | [table-5](tables/table-5.csv) | Table 5. Datasets and resources for training and evaluation. | 16 |
-| [table-6](tables/table-6.csv) | Table 6. Taxonomy of representative methods. A to E as defined above. Coupling: D = data-level, F = feature-level, P = physics-level. Model and input cells follow the cited paper or its abstract; where the material read does not name the learner or the inputs, the cell says so. – = not verified against the source, omitted. | 60 |
+| [table-6](tables/table-6.csv) | Table 6. Taxonomy of representative methods. A to E as defined above. Coupling: D = data-level, F = feature-level, P = physics-level. Model and input cells follow the cited paper or its abstract. | 60 |
 | [table-7](tables/table-7.csv) | Table 7. Summary of property-prediction settings. | 6 |
 | [table-8](tables/table-8.csv) | Table 8. Remote sensing and geophysics in geohazard assessment. | 6 |
 | [table-9](tables/table-9.csv) | Table 9. Strategies for coupling remote sensing with geophysical inversion. | 8 |
-| [table-10](tables/table-10.csv) | Table 10. Reported results and STRATA audit (as reported, not re-run). n/r = not reported in the abstract or full text read; STRATA items are judged retrospectively by the survey author and numbered as in the checklist of Section 12.2. | 17 |
+| [table-10](tables/table-10.csv) | Table 10. Reported results and STRATA audit (as reported, not re-run). One rule is used for all rows, with the check numbers of Section 12.2: a check listed first is fully met, that is, every part of its wording is answered in the paper; a check in parentheses is partly met; n.a. = not applicable; any check not listed is not met. A4 is n.a. for every row, because no study runs an inversion with a prior, and A2 is n.a. where the target is static, a single-period or single-season value, or tied to single events. S1 to S3 are n.a. where no model is trained [68] or where the same grid is predicted only in later months [10], and T2 is n.a. where the predictors are land-surface model output and its forcing rather than remote-sensing data [10]. A5 is met where code and data are released; whether the exact splits are included was not checked. Rows were scored from the main text only. | 17 |
 
 ## Reproducing the search counts
 
@@ -75,6 +75,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [164] Y. Wei, Z. Wu, J. Wang, H. Shen, Y. Chen, "A 1 km gridded dataset of Northern Hemisphere permafrost active layer thickness (2000-2024)," Earth System Science Data, vol. 18, no. 11, pp. 8211-8227, 2026, doi:10.5194/essd-18-8211-2026. [DOI](https://doi.org/10.5194/essd-18-8211-2026)
 - [165] J. Du, K. A. Endsley, K. Bakian Dogaheh, et al., "Assessing spatial heterogeneity of active layer thickness over Arctic-foothills tundra, North Slope Alaska," The Cryosphere, vol. 20, no. 8, pp. 4277-4291, 2026, doi:10.5194/tc-20-4277-2026. [DOI](https://doi.org/10.5194/tc-20-4277-2026)
 - [166] N. Nakata, J. Liu, G. Chen, R. Nakata, C. Varadharajan, "Subsurface property mapping using Google AlphaEarth Foundations," arXiv:2604.14756, 2026. [arXiv](https://arxiv.org/abs/2604.14756)
+- [168] J. Linnenbrink, J. Nowosad, M. Ludwig, A. F. Jablotschkin, F. Schumacher, T. Kattenborn, H. Meyer, "STeMP: Spatio-Temporal Modelling Protocol," arXiv:2607.20592, 2026. [arXiv](https://arxiv.org/abs/2607.20592)
 
 ### 2025
 
@@ -101,7 +102,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 ### 2023
 
 - [16] J. Jakubik, S. Roy, C. E. Phillips, et al., "Foundation models for generalist geospatial artificial intelligence," arXiv:2310.18660, 2023. [arXiv](https://arxiv.org/abs/2310.18660)
-- [135] A. N. Angelopoulos, S. Bates, "A gentle introduction to conformal prediction and distribution-free uncertainty quantification," arXiv:2107.07511, 2021; published version "Conformal prediction: a gentle introduction," 2023, doi:10.1561/2200000101. [arXiv](https://arxiv.org/abs/2107.07511) · [DOI](https://doi.org/10.1561/2200000101)
+- [135] A. N. Angelopoulos, S. Bates, "Conformal prediction: a gentle introduction," Foundations and Trends in Machine Learning, vol. 16, no. 4, pp. 494-591, 2023, doi:10.1561/2200000101 (arXiv:2107.07511). [arXiv](https://arxiv.org/abs/2107.07511) · [DOI](https://doi.org/10.1561/2200000101)
 - [148] M. F. Hasan, R. Smith, S. Vajedian, R. Pommerenke, S. Majumdar, "Global land subsidence mapping reveals widespread loss of aquifer storage capacity," Nature Communications, vol. 14, 6180, 2023, doi:10.1038/s41467-023-41933-z. [DOI](https://doi.org/10.1038/s41467-023-41933-z)
 
 ### 2022
@@ -113,6 +114,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [129] B. Wilson, A. Singh, A. Sethi, "Shallow water bathymetry survey using an autonomous surface vehicle," Proc. IEEE International Geoscience and Remote Sensing Symposium (IGARSS), pp. 7898-7901, 2022, doi:10.1109/IGARSS46834.2022.9884007 (arXiv:2207.08492). [arXiv](https://arxiv.org/abs/2207.08492) · [DOI](https://doi.org/10.1109/IGARSS46834.2022.9884007)
 - [140] H. Shirmard, E. Farahbakhsh, R. D. Müller, R. Chandra, "A review of machine learning in processing remote sensing data for mineral exploration," Remote Sensing of Environment, vol. 268, 112750, 2022, doi:10.1016/j.rse.2021.112750 (arXiv:2103.07678). [arXiv](https://arxiv.org/abs/2103.07678) · [DOI](https://doi.org/10.1016/j.rse.2021.112750)
 - [150] A. Kusupati, G. Bhatt, A. Rege, et al., "Matryoshka representation learning," Advances in Neural Information Processing Systems (NeurIPS), 2022 (arXiv:2205.13147). [arXiv](https://arxiv.org/abs/2205.13147)
+- [169] J. Wilford, Y. Ley-Cooper, S. Basak, K. Czarnota, "High resolution conductivity mapping using regional AEM survey and machine learning," in K. Czarnota (ed.), Exploring for the Future: Extended Abstracts, Geoscience Australia, Canberra, 2022, doi:10.26186/146380; data package, 2022, doi:10.26186/146163. [DOI](https://doi.org/10.26186/146380)
 
 ### 2021
 
@@ -159,7 +161,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [102] V. Puzyrev, "Deep learning electromagnetic inversion with convolutional neural networks," Geophysical Journal International, vol. 218, no. 2, pp. 817-832, 2019, doi:10.1093/gji/ggz204. [DOI](https://doi.org/10.1093/gji/ggz204)
 - [105] M. M. Rahaman, B. Thakur, A. Kalra, R. Li, P. Maheshwari, "Estimating high-resolution groundwater storage from GRACE: a random forest approach," Environments, vol. 6, no. 6, 63, 2019, doi:10.3390/environments6060063. [DOI](https://doi.org/10.3390/environments6060063)
 - [109] O. Ghorbanzadeh, T. Blaschke, K. Gholamnia, S. R. Meena, D. Tiede, J. Aryal, "Evaluation of different machine learning methods and deep-learning convolutional neural networks for landslide detection," Remote Sensing, vol. 11, no. 2, 196, 2019, doi:10.3390/rs11020196. [DOI](https://doi.org/10.3390/rs11020196)
-- [119] P. Ghamisi, et al., "Multisource and multitemporal data fusion in remote sensing: a comprehensive review of the state of the art," IEEE Geoscience and Remote Sensing Magazine, vol. 7, no. 1, pp. 6-39, 2019, doi:10.1109/MGRS.2018.2890023. [DOI](https://doi.org/10.1109/MGRS.2018.2890023)
+- [119] P. Ghamisi, B. Rasti, N. Yokoya, et al., "Multisource and multitemporal data fusion in remote sensing: a comprehensive review of the state of the art," IEEE Geoscience and Remote Sensing Magazine, vol. 7, no. 1, pp. 6-39, 2019, doi:10.1109/MGRS.2018.2890023. [DOI](https://doi.org/10.1109/MGRS.2018.2890023)
 - [126] M. Raissi, P. Perdikaris, G. E. Karniadakis, "Physics-informed neural networks: a deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations," Journal of Computational Physics, vol. 378, pp. 686-707, 2019, doi:10.1016/j.jcp.2018.10.045. [DOI](https://doi.org/10.1016/j.jcp.2018.10.045)
 - [127] M. Reichstein, G. Camps-Valls, B. Stevens, et al., "Deep learning and process understanding for data-driven Earth system science," Nature, vol. 566, no. 7743, pp. 195-204, 2019, doi:10.1038/s41586-019-0912-1. [DOI](https://doi.org/10.1038/s41586-019-0912-1)
 - [137] K. J. Bergen, P. A. Johnson, M. V. de Hoop, G. C. Beroza, "Machine learning for data-driven discovery in solid Earth geoscience," Science, vol. 363, no. 6433, eaau0323, 2019, doi:10.1126/science.aau0323. [DOI](https://doi.org/10.1126/science.aau0323)
@@ -186,7 +188,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [79] C. Rücker, T. Günther, F. M. Wagner, "pyGIMLi: an open-source library for modelling and inversion in geophysics," Computers & Geosciences, vol. 109, pp. 106-123, 2017, doi:10.1016/j.cageo.2017.07.011. [DOI](https://doi.org/10.1016/j.cageo.2017.07.011)
 - [82] T. Hengl, J. Mendes de Jesus, G. B. M. Heuvelink, et al., "SoilGrids250m: global gridded soil information based on machine learning," PLoS ONE, vol. 12, no. 2, e0169748, 2017, doi:10.1371/journal.pone.0169748. [DOI](https://doi.org/10.1371/journal.pone.0169748)
 - [84] W. Shangguan, T. Hengl, J. Mendes de Jesus, H. Yuan, Y. Dai, "Mapping the global depth to bedrock for land surface modeling," Journal of Advances in Modeling Earth Systems, vol. 9, no. 1, pp. 65-88, 2017, doi:10.1002/2016MS000686. [DOI](https://doi.org/10.1002/2016MS000686)
-- [93] K. Fang, C. Shen, D. Kifer, X. Yang, "Prolongation of SMAP to spatiotemporally seamless coverage of continental U.S. using a deep learning neural network," Geophysical Research Letters, vol. 44, no. 21, 2017, doi:10.1002/2017GL075619. [DOI](https://doi.org/10.1002/2017GL075619)
+- [93] K. Fang, C. Shen, D. Kifer, X. Yang, "Prolongation of SMAP to spatiotemporally seamless coverage of continental U.S. using a deep learning neural network," Geophysical Research Letters, vol. 44, no. 21, pp. 11,030-11,039, 2017, doi:10.1002/2017GL075619. [DOI](https://doi.org/10.1002/2017GL075619)
 - [98] R. G. Smith, R. Knight, J. Chen, et al., "Estimating the permanent loss of groundwater storage in the southern San Joaquin Valley, California," Water Resources Research, vol. 53, no. 3, pp. 2133-2148, 2017, doi:10.1002/2016WR019861. [DOI](https://doi.org/10.1002/2016WR019861)
 - [103] J. Zhu, L. G. Baise, E. M. Thompson, "An updated geospatial liquefaction model for global application," Bulletin of the Seismological Society of America, vol. 107, no. 3, pp. 1365-1385, 2017, doi:10.1785/0120160198. [DOI](https://doi.org/10.1785/0120160198)
 - [124] N. Linde, D. Ginsbourger, J. Irving, F. Nobile, A. Doucet, "On uncertainty quantification in hydrogeology and hydrogeophysics," Advances in Water Resources, vol. 110, pp. 166-181, 2017, doi:10.1016/j.advwatres.2017.10.014. [DOI](https://doi.org/10.1016/j.advwatres.2017.10.014)
@@ -233,11 +235,11 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 - [33] M. Drusch, U. Del Bello, S. Carlier, et al., "Sentinel-2: ESA's optical high-resolution mission for GMES operational services," Remote Sensing of Environment, vol. 120, pp. 25-36, 2012, doi:10.1016/j.rse.2011.11.026. [DOI](https://doi.org/10.1016/j.rse.2011.11.026)
 - [39] R. Torres, P. Snoeij, D. Geudtner, et al., "GMES Sentinel-1 mission," Remote Sensing of Environment, vol. 120, pp. 9-24, 2012, doi:10.1016/j.rse.2011.05.028. [DOI](https://doi.org/10.1016/j.rse.2011.05.028)
-- [56] N. K. Pavlis, S. A. Holmes, S. C. Kenyon, J. K. Factor, "The development and evaluation of the Earth Gravitational Model 2008 (EGM2008)," Journal of Geophysical Research: Solid Earth, vol. 117, no. B4, 2012, doi:10.1029/2011JB008916. [DOI](https://doi.org/10.1029/2011JB008916)
-- [67] L. Liu, K. Schaefer, T. Zhang, J. Wahr, "Estimating 1992-2000 average active layer thickness on the Alaskan North Slope from remotely sensed surface subsidence," Journal of Geophysical Research: Earth Surface, vol. 117, no. F1, 2012, doi:10.1029/2011JF002041. [DOI](https://doi.org/10.1029/2011JF002041)
+- [56] N. K. Pavlis, S. A. Holmes, S. C. Kenyon, J. K. Factor, "The development and evaluation of the Earth Gravitational Model 2008 (EGM2008)," Journal of Geophysical Research: Solid Earth, vol. 117, no. B4, B04406, 2012, doi:10.1029/2011JB008916. [DOI](https://doi.org/10.1029/2011JB008916)
+- [67] L. Liu, K. Schaefer, T. Zhang, J. Wahr, "Estimating 1992-2000 average active layer thickness on the Alaskan North Slope from remotely sensed surface subsidence," Journal of Geophysical Research: Earth Surface, vol. 117, no. F1, F01005, 2012, doi:10.1029/2011JF002041. [DOI](https://doi.org/10.1029/2011JF002041)
 - [70] A. Yong, S. E. Hough, J. Iwahashi, A. Braverman, "A terrain-based site-conditions map of California with implications for the contiguous United States," Bulletin of the Seismological Society of America, vol. 102, no. 1, pp. 114-128, 2012, doi:10.1785/0120100262. [DOI](https://doi.org/10.1785/0120100262)
-- [76] B. J. Minsley, J. D. Abraham, B. D. Smith, et al., "Airborne electromagnetic imaging of discontinuous permafrost," Geophysical Research Letters, vol. 39, no. 2, 2012, doi:10.1029/2011GL050079. [DOI](https://doi.org/10.1029/2011GL050079)
-- [87] J. Hartmann, N. Moosdorf, "The new global lithological map database GLiM: a representation of rock properties at the Earth surface," Geochemistry, Geophysics, Geosystems, vol. 13, no. 12, 2012, doi:10.1029/2012GC004370. [DOI](https://doi.org/10.1029/2012GC004370)
+- [76] B. J. Minsley, J. D. Abraham, B. D. Smith, et al., "Airborne electromagnetic imaging of discontinuous permafrost," Geophysical Research Letters, vol. 39, no. 2, L02503, 2012, doi:10.1029/2011GL050079. [DOI](https://doi.org/10.1029/2011GL050079)
+- [87] J. Hartmann, N. Moosdorf, "The new global lithological map database GLiM: a representation of rock properties at the Earth surface," Geochemistry, Geophysics, Geosystems, vol. 13, no. 12, 2012GC004370, 2012, doi:10.1029/2012GC004370. [DOI](https://doi.org/10.1029/2012GC004370)
 - [117] F. D. van der Meer, H. M. A. van der Werff, F. J. A. van Ruitenbeek, et al., "Multi- and hyperspectral geologic remote sensing: a review," International Journal of Applied Earth Observation and Geoinformation, vol. 14, no. 1, pp. 112-128, 2012, doi:10.1016/j.jag.2011.08.002. [DOI](https://doi.org/10.1016/j.jag.2011.08.002)
 
 ### 2011
@@ -276,7 +278,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 ### 2004
 
-- [53] B. D. Tapley, S. Bettadpur, M. Watkins, C. Reigber, "The gravity recovery and climate experiment: mission overview and early results," Geophysical Research Letters, vol. 31, no. 9, 2004, doi:10.1029/2004GL019920. [DOI](https://doi.org/10.1029/2004GL019920)
+- [53] B. D. Tapley, S. Bettadpur, M. Watkins, C. Reigber, "The gravity recovery and climate experiment: mission overview and early results," Geophysical Research Letters, vol. 31, no. 9, L09607, 2004, doi:10.1029/2004GL019920. [DOI](https://doi.org/10.1029/2004GL019920)
 - [62] S. Lambot, E. C. Slob, I. van den Bosch, B. Stockbroeckx, M. Vanclooster, "Modeling of ground-penetrating radar for accurate characterization of subsurface electric properties," IEEE Transactions on Geoscience and Remote Sensing, vol. 42, no. 11, pp. 2555-2568, 2004, doi:10.1109/TGRS.2004.834800. [DOI](https://doi.org/10.1109/TGRS.2004.834800)
 
 ### 2003

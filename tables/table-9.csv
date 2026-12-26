@@ -1,10 +1,10 @@
 # Table 9. Strategies for coupling remote sensing with geophysical inversion.
 Strategy,Mechanism,Remote-sensing role,Example or nearest precedent,Maturity
 Covariate regression,Remote sensing predicts property; no inversion,Input,[82],High
-Reference or starting model,Remote-sensing map as m\_ref in regularised inversion,Prior mean,Proposed here; no field example found,Low
-Cross-gradient structural coupling,Shared structure between m and r,Structural constraint,"Geophysics-only precedents [121, 122]",Low with remote sensing
+Reference or starting model,Remote-sensing map as m_ref in regularised inversion,Prior mean,No example among the studies reviewed here,Low
+Cross-gradient structural coupling,Shared structure between m and r,Structural constraint,"Geophysics-only precedents [122, 123]",Low with remote sensing
 Zonation from remote-sensing classes,Clustering defines zones with shared parameters,Geometry,Geophysics-only precedent [123],Low with remote sensing
 Conditioned generative prior,Deep generative prior conditioned on surface rasters,Prior distribution,"Unconditioned precedents [14, 100]",Emerging
-Response-structure physical coupling,InSAR response plus AEM structure through compaction model,Observed response,"[65, 98]",Medium
+Response-structure physical coupling,InSAR response plus aquifer structure (from AEM or geological information) through a compaction estimate,Observed response,"[65, 98]",Medium
 Hybrid residual learning,Physical model plus network learning mismatch,Constraint on totals,[10],Medium
-Appraisal of prior influence,Learned or Bayesian appraisal of inverted model,Diagnostic,[124],Emerging
+Appraisal of prior influence,Learned or Bayesian appraisal of inverted model,Diagnostic,General review of uncertainty quantification [124],Emerging

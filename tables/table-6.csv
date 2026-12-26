@@ -1,57 +1,57 @@
-"# Table 6. Taxonomy of representative methods. A to E as defined above. Coupling: D = data-level, F = feature-level, P = physics-level. Model and input cells follow the cited paper or its abstract; where the material read does not name the learner or the inputs, the cell says so. – = not verified against the source, omitted."
+"# Table 6. Taxonomy of representative methods. A to E as defined above. Coupling: D = data-level, F = feature-level, P = physics-level. Model and input cells follow the cited paper or its abstract."
 #,Family,Study,Remote-sensing input,Subsurface target (source),Model,Coupling,Scale
-1,A,Wilson et al. 2022 [12],UAVSAR L-band full PolSAR,Resistivity (MT inversion),"Dual-input UNet, compared with other CNNs",D,Geothermal field
+1,A,Wilson et al. 2022 [12],23 polarimetric features from UAVSAR L-band PolSAR,Resistivity (top slice of an MT inversion),"Dual-input UNet, compared with other CNNs",F,One geothermal field
 2,A,Dubois et al. 1995 [4],"Two co-polarised radar channels (SIR-C, AIRSAR)",Surface soil moisture and roughness,Empirical backscatter algorithm,P,Airborne and spaceborne scenes
-3,A,Oh et al. 1992 [5],"Polarimetric radar, L-, C- and X-band",Moisture and roughness,Empirical model inversion,P,–
+3,A,Oh et al. 1992 [5],"Polarimetric radar, L-, C- and X-band",Moisture and roughness,Empirical model inversion,P,Bare-soil test surfaces
 4,A,Hajnsek et al. 2003 [44],Airborne L-band PolSAR,Surface moisture and roughness,Inversion from eigenvalues and eigenvectors of the coherency matrix,P,"Test sites, Germany"
-5,A,Tabatabaeenejad et al. 2015 [46],AirMOSS P-band SAR,Subsurface moisture profile,Physics retrieval of polynomial profile,P,Regional
+5,A,Tabatabaeenejad et al. 2015 [46],AirMOSS P-band SAR,Subsurface moisture profile,Physics retrieval of polynomial profile,P,"100 km by 25 km area, Arizona"
 6,A,Chen et al. 2019 [48],P-band SAR time series,Active-layer properties,Physics retrieval,P,"Regional, Alaska"
 7,A,Liu et al. 2012 [67],InSAR seasonal subsidence,Active-layer thickness,Thaw-settlement model,P,"Regional, Alaska"
 8,A,Schaefer et al. 2015 (ReSALT) [68],InSAR seasonal subsidence,"Active-layer thickness (probing, GPR)",Thaw-settlement model,P,"Site, Alaska"
-9,A,Wald and Allen 2007 [69],DEM slope,Vs30 (measured),Empirical correlation,D,Calibrated in four countries
+9,A,Wald and Allen 2007 [69],DEM slope,Vs30 (measured),Empirical correlation,F,Calibrated in four countries
 10,A,Yong et al. 2012 [70],Terrain classes from DEM,Vs30,Terrain classification,F,California
 11,A,Heath et al. 2020 [89],Slope plus regional maps,Vs30,Hybrid map blending,F,Global
-12,A,Zhu et al. 2017 [103],"Vs30, precipitation, distance to water, water-table depth",Liquefaction occurrence,Logistic regression,F,Global
-13,A,Wang et al. 2020 [104],"Landsat 8 OLI, Sentinel-2 MSI",Soil salinity (laboratory EC),Cubist,F,"Regional, arid China"
+12,A,Zhu et al. 2017 [103],"Slope-derived Vs30, precipitation, distance to water, water-table depth, with peak ground velocity",Liquefaction occurrence,Logistic regression,F,Global
+13,A,Wang et al. 2020 [104],"Landsat 8 OLI, Sentinel-2 MSI",Soil salinity (laboratory EC),Cubist,F,"Nature reserve, arid northwest China"
 14,A,Padarian et al. 2019 [90],Covariates as a 3-D image stack,Soil organic carbon at depth,Multi-task CNN,F,"National, Chile"
 15,A,Hengl et al. 2017 (SoilGrids250m) [82],"Remote-sensing, climate, DEM covariates",Soil properties at standard depths,Random forest and gradient boosting ensemble,F,Global
 16,A,Poggio et al. 2021 (SoilGrids 2.0) [83],Covariates,Soil properties with uncertainty,Quantile random forest,F,Global
 17,A,Shangguan et al. 2017 [84],Remote-sensing and DEM covariates,Depth to bedrock (boreholes),Random forest and gradient boosting,F,Global
 18,A,St. Clair et al. 2015 [52],Topography,Base of fractured bedrock (seismic velocity and resistivity surveys),Topographic stress model,P,Three study areas
-19,B,Miro and Famiglietti 2018 [91],"GRACE plus precipitation, temperature, slope and soil type",Groundwater storage change,Artificial neural network,F,Central Valley
-20,B,Seyoum et al. 2019 [11],"GRACE TWSA, hydroclimatic variables",Groundwater level anomaly (wells),Boosted regression trees,F,"Glacial aquifer, USA"
-21,B,Rahaman et al. 2019 [105],GRACE and covariates,Groundwater storage,Random forest,F,Northern High Plains aquifer
+19,B,Miro and Famiglietti 2018 [91],"GRACE plus precipitation, temperature, slope and soil type",Groundwater storage change,Artificial neural network,F,Part of the Central Valley
+20,B,Seyoum et al. 2019 [11],"GRACE TWSA, hydroclimatic variables",Groundwater level anomaly (wells),Boosted regression trees,F,"Glacial aquifer system, Illinois"
+21,B,Rahaman et al. 2019 [105],"GRACE, land-surface-model, weather and terrain variables",Groundwater storage anomaly,Random forest,F,Northern High Plains aquifer
 22,B,Sun et al. 2019 [10],"GRACE, hydrological model output",Model-GRACE mismatch,CNN learning the residual,P,India
-23,B,Abbaszadeh et al. 2019 [92],SMAP plus covariates,1 km soil moisture (in situ),Ensemble learning method (learner not named in the abstract),F,CONUS
+23,B,Abbaszadeh et al. 2019 [92],"SMAP, precipitation, surface temperature, elevation, NDVI",1 km soil moisture (validated in situ),"Random forest, one model per soil-texture class",F,CONUS
 24,B,Fang et al. 2017 [93],"Forcings, simulated soil moisture and static attributes (SMAP as target)",SMAP soil moisture with continuous coverage in space and time,LSTM,F,CONUS
-25,C,Cracknell and Reading 2014 [7],Remotely sensed geophysical data,Lithology,Five learners compared (random forest a good first choice),F,Regional
-26,C,Harris and Grunsky 2015 [8],Geophysical and geochemical data,Lithology,Random forest,F,Northern Canada
+25,C,Cracknell and Reading 2014 [7],"Airborne magnetics, gamma-ray spectrometry and elevation, Landsat 7 ETM+",Lithology,Five learners compared (random forest a good first choice),F,"About 160 km², Broken Hill, Australia"
+26,C,Harris and Grunsky 2015 [8],"Airborne magnetic and gamma-ray data, lake-sediment geochemistry",Lithology,Random forest,F,"Part of the Hearne domain, Nunavut, Canada"
 27,C,Kuhn et al. 2018 [9],Geophysical and remote-sensing data,Lithology with entropy-based uncertainty,Random forest,F,Eastern Goldfields
 28,C,Jackisch et al. 2019 [77],Drone hyperspectral and drone magnetics,Fe-Ti-V mineralisation,"Band ratios and spectral classification, total magnetic intensity; normalised weighted mean",F,"Deposit, Finland"
-29,C,Booysen et al. 2020 [106],UAV hyperspectral,Rare-earth elements,Direct REE mapping (Nd detected below 200 ppm),D,"Two sites, Namibia and Finland"
+29,C,Booysen et al. 2020 [106],UAV hyperspectral,Rare-earth elements,Minimum-wavelength mapping of Nd absorption (Nd detected below 200 ppm),F,"Two sites, Namibia and Finland"
 30,C,Kirsch et al. 2018 [107],"Terrestrial and drone hyperspectral, photogrammetry",Lithology and mineral maps,Spectral angle mapping; random forest on LWIR abundances,F,Quarry face
-31,C,Li et al. 2021 [108],Evidence layers (types not given in the record read),Mineral prospectivity,CNN with random-drop augmentation,F,–
+31,C,Li et al. 2021 [108],Multi-source geoscience evidence layers,Mineral prospectivity,CNN with random-drop augmentation,F,"Southwestern Fujian, China"
 32,C,Sun et al. 2020 [94],"Eight geological, gravity, magnetic and geochemical layers",Mineral prospectivity,"Random forest, SVM, ANN, CNN",F,Southern Jiangxi
-33,C,Naghibi et al. 2016 [95],"DEM derivatives, lithology, land use",Groundwater potential (spring locations),"BRT, CART, random forest",F,Iran
-34,C,Ghorbanzadeh et al. 2019 [109],Optical imagery and DEM,Landslide inventory,"CNN versus ANN, SVM, random forest",F,"Regional, Nepal"
+33,C,Naghibi et al. 2016 [95],"DEM derivatives, lithology, land use",Groundwater potential (spring locations),"BRT, CART, random forest",F,"Koohrang Watershed, Iran"
+34,C,Ghorbanzadeh et al. 2019 [109],Optical imagery and DEM,Landslide inventory,"CNN versus ANN, SVM, random forest",F,"Southern Rasuwa district, Nepal"
 35,C,Merghadi et al. 2020 [96],Conditioning factors,Landslide susceptibility,Comparison of learners (tree ensembles best),F,"Review plus case study, Algeria"
-36,C,Coolbaugh et al. 2007 [71],ASTER thermal infrared,Geothermal surface anomalies,Thermal anomaly detection,P,"Bradys Hot Springs, Nevada"
-37,D,Chaussard et al. 2014 [97],InSAR time series,"Hydraulic head, aquifer and fault properties",Deformation modelling (poroelastic rebound),P,Santa Clara Valley
+36,C,Coolbaugh et al. 2007 [71],ASTER thermal infrared,Geothermal surface anomalies,"Anomaly detection after albedo, topographic and day-night correction",P,"Bradys Hot Springs, Nevada"
+37,D,Chaussard et al. 2014 [97],InSAR time series plus heads,"Hydraulic head, aquifer and fault properties",Principal component analysis; poroelastic interpretation,P,Santa Clara Valley
 38,D,Smith et al. 2017 [98],InSAR plus heads,Permanent storage loss,Compaction estimated by two approaches,P,San Joaquin Valley
-39,D,Smith et al. 2018 [66],Land subsidence as an indicator of pumping,Arsenic concentration in groundwater,Quantitative subsidence-arsenic model (learner not named in the abstract),F,San Joaquin Valley
-40,D,Smith and Knight 2019 [65],InSAR plus AEM,Subsidence model with AEM-derived clay,Compaction model constrained by AEM,P,San Joaquin Valley
-41,D,Smith and Majumdar 2020 [99],"InSAR-derived subsidence, predictor rasters",Subsidence and storage loss,Machine-learning model (learner not named in the abstract),F,Western USA
+39,D,Smith et al. 2018 [66],"InSAR-derived subsidence, with water-chemistry, aquifer, elevation and climate predictors",Arsenic concentration in groundwater (838 wells),Random forest,F,San Joaquin Valley
+40,D,Smith and Knight 2019 [65],InSAR plus AEM,Subsidence and AEM-derived clay thickness,"One-dimensional compaction model, joint MCMC inversion",P,San Joaquin Valley
+41,D,Smith and Majumdar 2020 [99],"Evapotranspiration, GRACE trend, precipitation, land use, sediment thickness",Subsidence (InSAR and GPS); storage loss,Random forest,F,Western USA
 42,D,Davydzenka et al. 2024 [110],"More than 46,000 subsidence data, 23 environmental parameters",Global subsidence,Deep-learning model,F,Global
 43,D,Ohenhen et al. 2024 [111],InSAR and GNSS,Vertical land motion and flood exposure,Geodetic analysis,D,US coasts
-44,D,Rouet-Leduc et al. 2021 [13],InSAR time series,Millimetre deformation,Deep autoencoder,D,Regional
+44,D,Rouet-Leduc et al. 2021 [13],InSAR time series,Millimetre deformation,Deep autoencoder,D,North Anatolian Fault; Coso geothermal field
 45,D,Anantrasirichai et al. 2018 [112],Wrapped interferograms,Volcanic deformation,Transfer-learned CNN,D,Global volcanoes
 46,D,Intrieri et al. 2018 [113],Sentinel-1 InSAR,Landslide precursors,Time-series analysis,D,Single landslide
 47,E,Wilson et al. 2022 [15],None (method donor),Resistivity section from apparent-resistivity pseudo-section,Convolutional variational encoder-decoder,D,Synthetic and field
 48,E,Laloy et al. 2018 [14],None (method donor),Categorical (facies) fields,Spatial GAN prior in MCMC,P,Synthetic
 49,E,Mosser et al. 2020 [100],None (method donor),Acoustic properties,GAN prior in waveform inversion,P,Synthetic
-50,E,Liu et al. 2020 [101],None (method donor),Resistivity,CNN direct inversion,D,–
+50,E,Liu et al. 2020 [101],None (method donor),Resistivity,CNN direct inversion,D,Synthetic; one field site
 51,E,Puzyrev 2019 [102],None (method donor),Resistivity,CNN EM inversion,D,Synthetic
-52,E,Liu et al. 2021 (GPRInvNet) [114],None (method donor),Permittivity,Deep encoder-decoder GPR inversion,D,Tunnel linings
+52,E,Liu et al. 2021 (GPRInvNet) [114],None (method donor),Permittivity,Deep encoder-decoder GPR inversion,D,"Synthetic and real data, tunnel linings"
 53,D,Hasan et al. 2023 [148],InSAR-derived subsidence from 47 regions plus coastal GNSS,Subsidence-rate class; storage loss,Random forest classifier,F,"Global, about 2 km"
 54,B,Zhang et al. 2026 [161],"GRACE and GRACE-FO mascons, 19 meteorological, hydrological, terrain, soil and vegetation predictors",Groundwater storage anomaly at 1 km (wells in held-out 1 degree blocks),"XGBoost, compared with a deep neural network, stratified by aquifer",F,Global
 55,A,Glover et al. 2026 [160],Sentinel-2 reflectance,Apparent-conductivity class (19 EMI surveys),Random forest,F,Coastal Ganges-Brahmaputra Delta
@@ -59,4 +59,4 @@
 57,A,Du et al. 2026 [165],"Drone multispectral imagery and DEM, Sentinel-2, ArcticDEM; UAVSAR L-band tested",Active-layer thickness (probing),"Two-stage random forest (5 m, then 10 m)",F,"Tundra, North Slope of Alaska"
 58,D,Shi et al. 2026 [162],"PS-InSAR velocity from 404 Sentinel-1 scenes (target), nine predictors including groundwater levels",Subsidence velocity,XGBoost with SHAP attribution,F,North China Plain
 59,C,Luo et al. 2026 [163],"ASTER, DEM, aeromagnetic, gravity and radiometric data, geochemistry, geology",Rare-earth prospectivity,Semi-supervised deep anomaly detection (DevNet),F,"Curnamona Province, Australia"
-60,A,Nakata et al. 2026 [166],"AlphaEarth embeddings, slope, tectonic indicator",Vs30; subsurface temperature,Embedding-based regression,F,Conterminous USA
+60,A,Nakata et al. 2026 [166],"AlphaEarth embeddings, slope, tectonic indicator",Vs30; subsurface temperature,Random forest and XGBoost (Vs30); multilayer perceptron (temperature),F,Conterminous USA

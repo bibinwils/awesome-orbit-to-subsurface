@@ -1,7 +1,7 @@
-# Table 4. Near-surface geophysical methods and their role.
+"# Table 4. Near-surface geophysical methods and their role. Depths and supports are indicative orders of magnitude and vary with instrument, layout and ground conditions."
 Method,Property,Typical depth,Support of one datum,Role with remote sensing
-Electrical resistivity tomography (ERT) [2],Resistivity,1 to 100 m,Metres along a line,"Label for resistivity prediction; monitoring partner for InSAR on landslides [23, 75]"
-"Electromagnetic induction (EMI, for example EM38) [59]",Apparent conductivity,0.5 to 6 m,About 1 m footprint,Label for salinity and clay mapping
+Electrical resistivity tomography (ERT) [2],Resistivity,1 to 100 m,Metres along a line,"Label for resistivity prediction; moisture monitoring on landslides [23, 75]"
+"Electromagnetic induction (EMI, for example EM38 and EM31) [59]",Apparent conductivity,0.5 to 6 m,About 1 m footprint,Label for salinity and clay mapping
 Airborne EM (AEM) [76],Resistivity,10 to 300 m,Tens of metres,Clay thickness for InSAR coupling [65]; permafrost
 Magnetotellurics (MT),Resistivity,Tens of metres to kilometres,Station,Label for PolSAR-to-resistivity
 Ground-penetrating radar (GPR) [61],Permittivity,0.1 to 10 m,Decimetres,Moisture labels for SAR; active layer

@@ -1,18 +1,18 @@
-"# Table 3. Remote-sensing missions most used in orbit-to-subsurface studies. – = not verified against the source, omitted."
+"# Table 3. Remote-sensing missions and systems relevant to orbit-to-subsurface studies. – = not verified against the source, omitted."
 Mission or system,Sensor type,Spatial resolution (typical),Revisit,Main subsurface use
 Sentinel-1 [39],"C-band SAR, InSAR",5 x 20 m,6 to 12 days,"Surface moisture, InSAR subsidence and landslides"
 Sentinel-2 [33],Multispectral,10 to 60 m,5 days,"Salinity proxies, vegetation stress, lithology"
 Landsat 8 and 9,"Multispectral, thermal","30 m, 100 m TIR",8 days combined,Long baselines for salinity and lithology
 ALOS-2 PALSAR-2,"L-band SAR, PolSAR",3 to 100 m,14 days,"Moisture under vegetation, InSAR"
 UAVSAR [40],"Airborne L-band PolSAR, InSAR",About 2 m (range),Campaign,"PolSAR-to-resistivity, levee and subsidence studies"
-"NISAR [41, 155]",L- and S-band SAR,3 to 10 m,12 days,Open L-band InSAR and moisture
-"BIOMASS [47, 154]",P-band SAR,200 m (biomass and height products),3-day near repeat; global cover in 9 to 17 months,Root-zone and active-layer potential
+"NISAR [41, 155]",L-band SAR (global) and S-band SAR (mainly India),"3 to 10 m, by mode",12 days,Open L-band InSAR and moisture
+"BIOMASS [47, 154]",P-band SAR,200 m (biomass and height products),"3-day near repeat; one global cycle in 9 to 17 months, with North America and Europe mostly excluded",Root-zone and active-layer potential; subsurface geology in arid regions is a secondary objective [47]
 AirMOSS [46],Airborne P-band SAR,About 100 m,Campaign,Root-zone soil moisture profiles
-"SMAP, SMOS [73, 74]",L-band radiometer,9 km (SMAP product) to 50 km (SMOS),2 to 3 days,"Surface soil moisture, downscaling targets"
+"SMAP, SMOS [73, 74]",L-band radiometer,About 40 km native; SMAP enhanced product on a 9 km grid,2 to 3 days,"Surface soil moisture, downscaling targets"
 "GRACE, GRACE-FO [53, 54]",Gravimetry,About 3 degrees (mascon size),Monthly,Groundwater storage change
-"EnMAP, PRISMA [34, 35]",Imaging spectrometer,30 m,Tasked,"Alteration mineralogy, soil properties"
-EMIT [36],Imaging spectrometer on ISS,About 60 m,–,Surface mineralogy in arid regions
-ASTER [37],"VNIR, SWIR, TIR",15 to 90 m,Archive,"Alteration, thermal anomalies [71]"
+"EnMAP, PRISMA [34, 35]",Imaging spectrometer,30 m (ground sampling),Tasked,"Alteration mineralogy, soil properties"
+EMIT [36],Imaging spectrometer on ISS,About 60 m,Variable,Surface mineralogy in arid regions
+ASTER [37],"VNIR, SWIR, TIR",15 to 90 m,"Archive, 2000 to 2026 (SWIR usable to April 2008, TIR to January 2026)","Alteration, thermal anomalies [71]"
 ECOSTRESS [38],Thermal on ISS,About 70 m,Varying overpass times (samples the diurnal cycle),"Evapotranspiration, groundwater-dependent vegetation"
-"ICESat-2, GEDI [50, 51]",Spaceborne LiDAR,Footprints of about 17 to 25 m,Tracks,"Ground elevation under canopy, landform"
+"ICESat-2, GEDI [50, 51]",Spaceborne LiDAR,Footprints of about 25 m (GEDI) and 11 m (ICESat-2; 17 m planned),Tracks,"Ground elevation under canopy, landform"
 Airborne LiDAR,LiDAR,–,Campaign,"Geomorphology, sinkholes, landslide scarps"
