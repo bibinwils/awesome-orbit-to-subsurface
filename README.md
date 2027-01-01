@@ -1,6 +1,6 @@
 # From Orbit to Subsurface: A Review of Machine Learning Linking Remote Sensing and Near-Surface Geophysics, with the STRATA Protocol
 
-Companion repository for the survey *From Orbit to Subsurface: A Review of Machine Learning Linking Remote Sensing and Near-Surface Geophysics, with the STRATA Protocol* by Dr Bibin Wilson (2026). It holds the paper list, every table of the survey in machine-readable form, the figures and the search queries.
+Companion repository for the survey *From Orbit to Subsurface: A Review of Machine Learning Linking Remote Sensing and Near-Surface Geophysics, with the STRATA Protocol* by Dr Bibin Wilson (2026), available as a preprint on EarthArXiv (version 1, not peer reviewed): [doi.org/10.31223/X57C1R](https://doi.org/10.31223/X57C1R). It holds the paper list, every table of the survey in machine-readable form, the figures and the search queries.
 
 ## Contents
 
@@ -44,12 +44,17 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 ## Citation
 
-```
+If you use the review, the tables or STRATA, please cite the preprint:
+
+```bibtex
 @misc{wilson2026orbitsubsurface,
-  title  = {{From Orbit to Subsurface: A Review of Machine Learning Linking Remote Sensing and Near-Surface Geophysics, with the STRATA Protocol}},
-  author = {Bibin Wilson},
-  year   = {2026},
-  url    = {https://github.com/bibinwils/awesome-orbit-to-subsurface}
+  title     = {{From Orbit to Subsurface: A Review of Machine Learning Linking Remote Sensing and Near-Surface Geophysics, with the STRATA Protocol}},
+  author    = {Wilson, Bibin},
+  year      = {2026},
+  publisher = {EarthArXiv},
+  doi       = {10.31223/X57C1R},
+  url       = {https://doi.org/10.31223/X57C1R},
+  note      = {Preprint, version 1}
 }
 ```
 
